@@ -3717,5 +3717,33 @@
       }
     },
     "expandedKeys": []
+  },
+  "content/安全学习/rce提权/提权总览.md": {
+    "scroll": 1.2589285714285714,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "content/安全学习/rce提权/index.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
   }
 }
