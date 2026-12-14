@@ -3775,15 +3775,15 @@
     "expandedKeys": []
   },
   "content/安全学习/Linux提权/Capabilities提权.md": {
-    "scroll": 14.564298651640168,
+    "scroll": 24.279533105252565,
     "cursor": {
       "from": {
-        "line": 34,
-        "ch": 0
+        "line": 58,
+        "ch": 20
       },
       "to": {
-        "line": 34,
-        "ch": 0
+        "line": 58,
+        "ch": 20
       }
     },
     "expandedKeys": []
