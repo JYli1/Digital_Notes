@@ -407,5 +407,10 @@ if __name__ == "__main__":
 # root提权
 登录后，家目录有几个文件
 ```bash
-
+root@Margin:/home/S1mpl3# ls
+drill-words.txt  ops-runbook.md   requests.log     user.txt
 ```
+![](file-20261219204818293.png)
+看了就是root密码是：
+`ROOT-<word>-<word>-<word>-<word>`，然后word就是drill-words.txt里面的那几个随机的。
+所以就是生成字典然后跑爆破就好了。
