@@ -413,4 +413,6 @@ drill-words.txt  ops-runbook.md   requests.log     user.txt
 ![](file-20261219204818293.png)
 看了就是root密码是：
 `ROOT-<word>-<word>-<word>-<word>`，然后word就是drill-words.txt里面的那几个随机的。
-所以就是生成字典然后跑爆破就好了。
+所以就是生成字典然后跑爆破就好了。10的4次方种组合。
+最后得到：`ROOT-amber-shadow-framework-generation`
+![](file-20261219205231157.png)
