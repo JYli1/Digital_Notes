@@ -67,4 +67,4 @@ User submini may run the following commands on Clon3:
     (root) NOPASSWD: /usr/local/bin/photon
 ```
 发现我们可以无密码root执行/usr/local/bin/photon。
-这里应该就是提权点了
+结合web上也是放这个工具的介绍，这里应该就是提权点了
