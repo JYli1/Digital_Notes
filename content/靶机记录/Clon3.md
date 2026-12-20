@@ -19,4 +19,23 @@ Nmap done: 1 IP address (1 host up) scanned in 7.27 seconds
 # web渗透
 首页就是一个`Photon`工具的帮助手册，介绍基本用法的。
 扫一下目录：
+```bash
+  D:\webtool    python .\Dirsearch\dirsearch.py -u http://clon3.dsz/
+D:\webtool\Dirsearch\lib\core\installation.py:24: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+
+  _|. _ _  _  _  _ _|_    v0.4.3
+ (_||| _) (/_(_|| (_| )
+
+Extensions: php, asp, aspx, jsp, html, htm | HTTP method: GET | Threads: 25 | Wordlist size: 12289
+
+Target: http://clon3.dsz/
+
+[16:42:26] Scanning:
+[16:42:46] 200 -    3KB - /index.html
+[16:42:56] 200 -    32B - /robots.txt
+[16:42:58] 200 -   363B - /sitemap.xml
+
+Task Completed
+```
 
