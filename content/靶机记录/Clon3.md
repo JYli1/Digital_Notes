@@ -67,4 +67,12 @@ User submini may run the following commands on Clon3:
     (root) NOPASSWD: /usr/local/bin/photon
 ```
 发现我们可以无密码root执行/usr/local/bin/photon。
-结合web上也是放这个工具的介绍，这里应该就是提权点了
+结合web上也是放这个工具的介绍，这里应该就是提权点了,看一下大致实现：
+```bash
+submini@Clon3:/usr/local/bin$ cat photon
+#!/bin/sh
+exec /usr/bin/python3 /opt/photon/photon.py "$@"
+```
+看一下，就是直接调用`/opt/photon/photon.py`
+*  **`"$@"`**：把当前脚本接收到的所有参数原样传递过去，每个参数保持独立，不会因空格被拆分。
+所以直接去看源码。
