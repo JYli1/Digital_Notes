@@ -39,3 +39,5 @@ Target: http://clon3.dsz/
 Task Completed
 ```
 
+![](file-20261220164500401.png)
+![](file-20261220164521094.png)
