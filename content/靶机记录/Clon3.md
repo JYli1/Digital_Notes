@@ -43,6 +43,6 @@ Task Completed
 ![](file-20261220164521094.png)
 我们看一下`notes/submini/r376mqHIAsVky5EFl06w`。
 ![](file-20261220164627997.png)
-发现服务器账号密码。
+发现服务器账号密码。`submini/r376mqHIAsVky5EFl06w`
 
 # 提权
