@@ -46,3 +46,23 @@ Task Completed
 发现服务器账号密码。`submini/r376mqHIAsVky5EFl06w`
 
 # 提权
+```bash
+submini@Clon3:~$ id
+uid=1000(submini) gid=1000(submini) groups=1000(submini)
+
+submini@Clon3:~$ ls -la
+total 24
+drwx------ 2 submini submini 4096 Dec 19 01:27 .
+drwxr-xr-x 3 root    root    4096 Dec 19 01:20 ..
+-rw-r--r-- 1 submini submini  220 Mar  8  2026 .bash_logout
+-rw-r--r-- 1 submini submini 3526 Mar  8  2026 .bashrc
+-rw-r--r-- 1 submini submini  807 Mar  8  2026 .profile
+-rw-r--r-- 1 submini submini   44 Dec 19 01:20 user.txt
+
+submini@Clon3:~$ sudo -l
+Matching Defaults entries for submini on Clon3:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin, use_pty
+
+User submini may run the following commands on Clon3:
+    (root) NOPASSWD: /usr/local/bin/photon
+```
