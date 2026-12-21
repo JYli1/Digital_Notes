@@ -128,3 +128,44 @@ internal.txt中应该就是一个爬取到的rul
 工具有个参数：
 -s, --seeds	额外的种子 URL
 也就是除了他自己爬之外应该可以自己定义要爬的内容，我们试试。
+```bash
+submini@Clon3:/tmp$ photon -u http://127.0.0.1 -o /tmp/aaa -s http://aaa.com
+/opt/photon/photon.py:19: SyntaxWarning: invalid escape sequence '\/'
+  / %s__%s \/ /_  ____  / /_____  ____
+      ____  __          __
+     / __ \/ /_  ____  / /_____  ____
+    / /_/ / __ \/ __ \/ __/ __ \/ __ \
+   / ____/ / / / /_/ / /_/ /_/ / / / /
+  /_/   /_/ /_/\____/\__/\____/_/ /_/ v1.3.2
+
+[+] URLs retrieved from robots.txt: 1
+[+] URLs retrieved from sitemap.xml: 4
+[~] Level 1: 7 URLs
+[!] Progress: 7/7
+[~] Crawling 0 JavaScript files
+
+--------------------------------------------------
+[+] Robots: 1
+[+] Internal: 7
+--------------------------------------------------
+[!] Total requests made: 8
+[!] Total time taken: 0 minutes 0 seconds
+[!] Requests per second: 12
+[+] Results saved in /tmp/aaa directory
+submini@Clon3:/tmp$ ls -la aaa
+total 8
+drwxrwxr-x 2 submini submini  80 Dec 21 01:12 .
+drwxrwxrwt 8 root    root    160 Dec 21 01:12 ..
+-rw-rw-r-- 1 submini submini 213 Dec 21 01:12 internal.txt
+-rw-rw-r-- 1 submini submini  24 Dec 21 01:12 robots.txt
+submini@Clon3:/tmp$ cat aaa/internal.txt
+http://clon3.dsz/manual.html
+http://clon3.dsz/notes/submini/r376mqHIAsVky5EFl06w
+http://clon3.dsz/../../../../../tmp/welome_to_Mazesec.txt
+http://aaa.com
+http://127.0.0.1
+http://127.0.0.1/notes/
+http://clon3.dsz/
+```
+我们添加的种子也被写入到了internal中
+这里就存在了任意文件写入了
