@@ -3806,12 +3806,12 @@
     "scroll": 141.8333304541607,
     "cursor": {
       "from": {
-        "line": 170,
-        "ch": 26
+        "line": 173,
+        "ch": 15
       },
       "to": {
-        "line": 170,
-        "ch": 26
+        "line": 173,
+        "ch": 15
       }
     },
     "expandedKeys": []
