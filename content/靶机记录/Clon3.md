@@ -78,5 +78,51 @@ exec /usr/bin/python3 /opt/photon/photon.py "$@"
 
 我们尝试一下工具：
 ```bash
+submini@Clon3:/tmp$ photon -u http://127.0.0.1 -o /tmp/aaa
+/opt/photon/photon.py:19: SyntaxWarning: invalid escape sequence '\/'
+  / %s__%s \/ /_  ____  / /_____  ____
+      ____  __          __
+     / __ \/ /_  ____  / /_____  ____
+    / /_/ / __ \/ __ \/ __/ __ \/ __ \
+   / ____/ / / / /_/ / /_/ /_/ / / / /
+  /_/   /_/ /_/\____/\__/\____/_/ /_/ v1.3.2
 
+[+] URLs retrieved from robots.txt: 1
+[+] URLs retrieved from sitemap.xml: 4
+[~] Level 1: 6 URLs
+[!] Progress: 6/6
+[~] Crawling 0 JavaScript files
+
+--------------------------------------------------
+[+] Robots: 1
+[+] Internal: 6
+--------------------------------------------------
+[!] Total requests made: 7
+[!] Total time taken: 0 minutes 0 seconds
+[!] Requests per second: 33
+[+] Results saved in /tmp/aaa directory
+
+submini@Clon3:/tmp$ ls -la aaa
+total 8
+drwxrwxr-x 2 submini submini  80 Dec 21 01:06 .
+drwxrwxrwt 8 root    root    160 Dec 21 01:06 ..
+-rw-rw-r-- 1 submini submini 198 Dec 21 01:06 internal.txt
+-rw-rw-r-- 1 submini submini  24 Dec 21 01:06 robots.txt
+
+submini@Clon3:/tmp$ cat aaa/internal.txt
+http://clon3.dsz/
+http://clon3.dsz/manual.html
+http://clon3.dsz/../../../../../tmp/welome_to_Mazesec.txt
+http://127.0.0.1/notes/
+http://clon3.dsz/notes/submini/r376mqHIAsVky5EFl06w
+http://127.0.0.1
+
+submini@Clon3:/tmp$ cat aaa/robots.txt
+http://127.0.0.1/notes/
 ```
+随便爬一下自己并保存，看看具体是怎么工作的。
+注意到。生成了两个文件，`internal.txt`和`robots.txt`
+robots.txt中保存的就是robots.txt得到的url
+internal.txt中应该就是一个爬取到的rul
+
+工具有个
