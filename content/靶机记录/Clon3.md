@@ -125,4 +125,6 @@ http://127.0.0.1/notes/
 robots.txt中保存的就是robots.txt得到的url
 internal.txt中应该就是一个爬取到的rul
 
-工具有个
+工具有个参数：
+-s, --seeds	额外的种子 URL
+也就是除了他自己爬之外应该可以自己定义要爬的内容，我们试试。
