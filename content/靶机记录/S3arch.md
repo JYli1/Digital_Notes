@@ -98,4 +98,5 @@ Checking license...
 License check failed: /etc/s3arch/license.key not found
 Contact ops@S3arch.local for a valid license.
 ```
-确实像上面说的报证书错误
+确实像上面说的报证书错误。
+最后是爆破出来了root密码1234567890
