@@ -92,5 +92,10 @@ Matching Defaults entries for hyj on S3arch:
 User hyj may run the following commands on S3arch:
     (root) NOPASSWD: /usr/local/bin/s3arch-helper
     
-
+hyj@S3arch:/usr/local/bin$ ./s3arch-helper
+S3arch index helper 1.2.3
+Checking license...
+License check failed: /etc/s3arch/license.key not found
+Contact ops@S3arch.local for a valid license.
 ```
+确实像上面说的报证书错误
