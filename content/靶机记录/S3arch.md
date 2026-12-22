@@ -103,8 +103,7 @@ Contact ops@S3arch.local for a valid license.
 ![](file-20261222213224869.png)
 `flag{root-c6f872d1b72896e4cab49e4f07c9eeaf}`
 # 复盘
-看了群主的wp，果然是有陷阱，但是还不止是会保持连接，并且我这样爆破由于
-
+看了群主的wp，果然是有陷阱，但是还不止是会保持连接
 看到 `_missing.php`：
 ```php
 <?php
@@ -145,4 +144,5 @@ while (!connection_aborted()) {
 所以说最快速的方法就是用dirsearch指定HEAD方法去扫
 
 我这里选择了GET方法，请求之后获取http响应头立马断开也是可以的，但是由于：
-这里会有一个prefork worker 池的限制，导致即使我们断开连接他每个进程也需要休眠4s，
+这里会有一个prefork worker 池的限制，导致即使我们断开连接他每个进程也需要休眠4s，所以理论上如果设定是无限sleep，那就算是这种方法也不行了，只能用HEAD方法爆破了。
+
