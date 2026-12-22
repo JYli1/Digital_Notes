@@ -20,4 +20,18 @@ Nmap done: 1 IP address (1 host up) scanned in 26.92 seconds
 一个搜索服务，但是搜什么都没有，SQL，XSS，SSTI都没有且秒级响应看不出问题。
 
 尝试目录扫描：
+```bash
+  D:\webtool\Dirsearch    python .\dirsearch.py -u http://10.141.30.42/
+D:\webtool\Dirsearch\lib\core\installation.py:24: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
 
+  _|. _ _  _  _  _ _|_    v0.4.3
+ (_||| _) (/_(_|| (_| )
+
+Extensions: php, asp, aspx, jsp, html, htm | HTTP method: GET | Threads: 25 | Wordlist size: 12289
+
+Target: http://10.141.30.42/
+
+[17:19:41] Scanning:
+```
+一直卡死。
