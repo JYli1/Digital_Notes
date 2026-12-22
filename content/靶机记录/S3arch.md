@@ -100,3 +100,7 @@ Contact ops@S3arch.local for a valid license.
 ```
 确实像上面说的报证书错误。
 最后是爆破出来了root密码1234567890
+![](file-20261222213224869.png)
+`flag{root-c6f872d1b72896e4cab49e4f07c9eeaf}`
+# 复盘
+看了群主的wp，果然是有陷阱，但是还不止是会保持连接，并且我这样爆破由于
