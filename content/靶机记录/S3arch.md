@@ -12,4 +12,12 @@ PORT   STATE SERVICE
 
 Nmap done: 1 IP address (1 host up) scanned in 26.92 seconds
 ```
+去看web
+
+# web渗透
+访问：
+![](file-20261222170926691.png)
+一个搜索服务，但是搜什么都没有，SQL，XSS，SSTI都没有且秒级响应看不出问题。
+
+尝试目录扫描：
 
