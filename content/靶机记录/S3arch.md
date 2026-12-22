@@ -145,3 +145,4 @@ while (!connection_aborted()) {
 所以说最快速的方法就是用dirsearch指定HEAD方法去扫
 
 我这里选择了GET方法，请求之后获取http响应头立马断开也是可以的，但是由于：
+这里会有一个prefork worker 池的限制，导致即使我们断开连接他每个进程也需要休眠4s，
