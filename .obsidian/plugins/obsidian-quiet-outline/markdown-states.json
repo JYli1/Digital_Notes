@@ -3821,11 +3821,11 @@
     "cursor": {
       "from": {
         "line": 6,
-        "ch": 27
+        "ch": 32
       },
       "to": {
-        "line": 6,
-        "ch": 27
+        "line": 5,
+        "ch": 3
       }
     },
     "expandedKeys": []
