@@ -3835,11 +3835,11 @@
     "cursor": {
       "from": {
         "line": 147,
-        "ch": 29
+        "ch": 0
       },
       "to": {
         "line": 147,
-        "ch": 29
+        "ch": 0
       }
     },
     "expandedKeys": []

@@ -145,4 +145,3 @@ while (!connection_aborted()) {
 所以说最快速的方法就是用dirsearch指定HEAD方法去扫
 
 我这里选择了GET方法，请求之后获取http响应头立马断开也是可以的，但是由于：
-Debian默认启动apache的prefork模式，导致
