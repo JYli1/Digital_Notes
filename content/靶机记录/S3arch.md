@@ -82,3 +82,15 @@ S3arch box notes
 * `/opt/s3arch/bin/snapshot.sh`以root执行
 * root密码在： `/var/backups/s3arch/root_credential.bak`
 那就看看备份密码：
+![](file-20261222211200759.png)
+是假密码，那还是看sudo -l吧
+```bash
+hyj@S3arch:~$ sudo -l
+Matching Defaults entries for hyj on S3arch:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin, use_pty
+
+User hyj may run the following commands on S3arch:
+    (root) NOPASSWD: /usr/local/bin/s3arch-helper
+    
+
+```
