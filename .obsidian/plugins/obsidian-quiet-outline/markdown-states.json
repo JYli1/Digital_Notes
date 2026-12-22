@@ -3820,12 +3820,12 @@
     "scroll": 4.334088879730751,
     "cursor": {
       "from": {
-        "line": 11,
-        "ch": 57
+        "line": 12,
+        "ch": 6
       },
       "to": {
-        "line": 11,
-        "ch": 57
+        "line": 12,
+        "ch": 6
       }
     },
     "expandedKeys": []
