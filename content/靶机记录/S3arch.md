@@ -48,3 +48,37 @@ AI分析。
 ![](file-20261222210233128.png)
 记得最好嵌套一层`bash -c`再编码一下，不然容易出一些小问题。
 
+# 横向hyj
+看一眼web文件：
+```bash
+www-data@S3arch:/var/www/html$ cat config.php 
+<?php
+// S3arch index service — runtime configuration
+// Managed by ops; do not commit changes to this file.
+
+define('S3ARCH_VERSION', '0.4.2');
+
+$S3ARCH_DB = [
+    'dsn'  => 'mysql:host=127.0.0.1;dbname=s3arch',
+    'user' => 'hyj',
+    'pass' => '7reFHgz7j0mZ5dC4uEav',
+];
+
+$S3ARCH_CACHE = '/var/cache/s3arch';
+```
+发现一个新用户的登录凭证，ssh上去：
+![](file-20261222210806619.png)
+`flag{user-ec81f540d6beb1ee639dc5cc853d977d}`
+# 提权
+```bash
+hyj@S3arch:~$ cat notes.txt
+S3arch box notes
+----------------
+- index snapshot script: /opt/s3arch/bin/snapshot.sh (ops runs it, don't touch)
+- s3arch-helper: sudo -l says I can run it, but it only reports a license error
+- root password was rotated by ops; I saved a copy in /var/backups/s3arch/root_credential.bak
+- web config: /var/www/html/config.php
+```
+* `/opt/s3arch/bin/snapshot.sh`以root执行
+* root密码在： `/var/backups/s3arch/root_credential.bak`
+那就看看备份密码：
