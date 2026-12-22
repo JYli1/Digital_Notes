@@ -104,3 +104,45 @@ Contact ops@S3arch.local for a valid license.
 `flag{root-c6f872d1b72896e4cab49e4f07c9eeaf}`
 # 复盘
 看了群主的wp，果然是有陷阱，但是还不止是会保持连接，并且我这样爆破由于
+
+看到 `_missing.php`：
+```php
+<?php
+// S3arch edge routing (soft 404 handling)
+$path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+$method = $_SERVER['REDIRECT_REQUEST_METHOD'] ?? ($_SERVER['REQUEST_METHOD'] ?? 'GET');
+
+// Cheap responses for probing and browser bookkeeping
+if ($method === 'HEAD' || $path === '/favicon.ico') {
+    header('Content-Type: text/html; charset=utf-8');
+    exit;
+}
+
+// Randomized calibration-style lookups (<word><sep><word>): compressed edge page.
+if (preg_match('/[_-]/', $path)) {
+    header('Content-Type: text/html; charset=utf-8');
+    header('Content-Encoding: gzip');
+    readfile('/opt/s3arch/soft404.gz');
+    exit;
+}
+
+// Everything else: hold the connection open.
+@set_time_limit(0);
+while (ob_get_level() > 0) { ob_end_clean(); }
+header('Content-Type: text/plain; charset=utf-8');
+echo ' ';
+flush();
+while (!connection_aborted()) {
+    sleep(4);
+    echo ' ';
+    flush();
+}
+```
+会匹配url中的路径，如果是包含 `_`/`-` 的话会返回一个gz压缩包。
+除此之外任何路径都会休眠4秒输出一个空格。一直循环，所以才保持一直连接，就是为了反制dirsearch这类扫描器。
+
+另外如果HTTP方法是HEAD的话就可以立马退出，也就是说如果我们用HEAD方法去扫还是可以扫的。
+所以说最快速的方法就是用dirsearch指定HEAD方法去扫
+
+我这里选择了GET方法，请求之后获取http响应头立马断开也是可以的，但是由于：
+Debian默认启动apache的prefork模式，导致
