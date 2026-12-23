@@ -53,4 +53,54 @@ fsight@Onlin3:~$ cat user.txt
 flag{user-ae096382fa21c14af9bd9c9895cba693}
 ```
 `flag{user-ae096382fa21c14af9bd9c9895cba693}`
-# 
+# 提权
+存在一个README.txt看一下
+```bash
+fsight@Onlin3:~$ cat README.txt
+Onlin3 终端接入节点
+===================
+本机为 Onlin3 终端接入节点。
+
+管理端（仅本机回环监听）:
+    http://127.0.0.1:8080/
+    
+fsight@Onlin3:~$ curl 127.0.0.1:8080
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>Onlin3 上线平台</title>
+<style>
+body{background:#0d1117;color:#c9d1d9;font-family:monospace;margin:24px}
+h1{color:#58a6ff} h2{color:#7ee787;border-bottom:1px solid #30363d;padding-bottom:4px}
+table{border-collapse:collapse;margin:8px 0} th,td{border:1px solid #30363d;padding:4px 10px;text-align:left}
+th{background:#161b22;color:#8b949e}
+form{background:#161b22;border:1px solid #30363d;padding:10px;margin:8px 0}
+input{background:#0d1117;border:1px solid #30363d;color:#c9d1d9;font-family:monospace;padding:3px 6px}
+button{background:#238636;border:0;color:#fff;padding:4px 14px;cursor:pointer}
+pre{background:#161b22;border:1px solid #30363d;padding:10px;white-space:pre-wrap;word-break:break-all}
+a{color:#58a6ff} .dim{color:#8b949e}
+.term{border:1px solid #30363d;border-radius:6px;overflow:hidden;margin:14px 0;background:#0d1117}
+.term-bar{background:#161b22;color:#8b949e;font-size:12px;padding:4px 10px;border-bottom:1px solid #30363d}
+.term-body{margin:0;padding:10px 12px;white-space:pre-wrap;word-break:break-all;background:#0d1117;border:0}
+.term-cmd{color:#7ee787}
+</style></head>
+<body>
+<h1>Onlin3 上线平台</h1>
+<p class="dim">127.0.0.1:8080 · internal only · 无需认证</p>
+<h2>在线主机</h2>
+<table>
+<tr><th>ID</th><th>主机名</th><th>用户</th><th>IP</th><th>上线时间</th><th>状态</th><th>agent</th></tr>
+<tr><td>1</td><td>JYlover</td><td>kali</td><td>10.141.30.212</td><td>20:41:50</td><td>在线</td><td>无 agent</td></tr>
+</table>
+<p><a href="/">[刷新]</a>
+
+<h2>在线主机 · 命令执行</h2>
+<form method="post" action="/hostcmd">
+主机 ID: <input name="id" size="4" value="1">
+命令: <input name="cmd" size="70" value="">
+<button type="submit">执行</button>
+</form>
+
+</body></html>
+```
+是我们那个工具的管理端，不爱看命令行可以弄出来自己放html文件里浏览器看。
+![](file-20261223100821012.png)
+这是给我上线C2了。。。
