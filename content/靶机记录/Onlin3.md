@@ -54,7 +54,7 @@ flag{user-ae096382fa21c14af9bd9c9895cba693}
 ```
 `flag{user-ae096382fa21c14af9bd9c9895cba693}`
 # 提权
-存在一个README.txt看一下
+存在一个README.txt看一下，有个8080的管理端：
 ```bash
 fsight@Onlin3:~$ cat README.txt
 Onlin3 终端接入节点
@@ -103,7 +103,7 @@ a{color:#58a6ff} .dim{color:#8b949e}
 ```
 是我们那个工具的管理端，不爱看命令行可以弄出来自己放html文件里浏览器看。
 ![](file-20261223100821012.png)
-这是给我上线C2了。。。这就被钓鱼了。还会检测是否使用agent吗？
+这是给我上线C2了。。。这就被钓鱼了。~~还会检测是否使用agent吗~~？
 传了gobuster上去扫目录：
 ![](file-20261223112200475.png)
 发现几个路由都看看：
@@ -122,3 +122,4 @@ uid=0(root) gid=0(root) groups=0(root)
 root@Onlin3:/# cat /root/root.txt 
 flag{root-2495f921db5f21779e09ea7c0099fe7b}
 ```
+`flag{root-2495f921db5f21779e09ea7c0099fe7b}`
