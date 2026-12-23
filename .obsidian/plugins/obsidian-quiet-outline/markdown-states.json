@@ -3834,12 +3834,12 @@
     "scroll": 125.33947401854911,
     "cursor": {
       "from": {
-        "line": 145,
-        "ch": 31
+        "line": 148,
+        "ch": 92
       },
       "to": {
-        "line": 145,
-        "ch": 31
+        "line": 148,
+        "ch": 92
       }
     },
     "expandedKeys": []
