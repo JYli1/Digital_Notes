@@ -2658,7 +2658,7 @@
     ]
   },
   "content/靶机记录/Open2靶机(todo).md": {
-    "scroll": 30.177098007647412,
+    "scroll": 104.18705463182897,
     "cursor": {
       "from": {
         "line": 7,
@@ -2893,7 +2893,7 @@
     ]
   },
   "content/靶机记录/PHAR.md": {
-    "scroll": 42.86678441363573,
+    "scroll": 66.89465376255046,
     "cursor": {
       "from": {
         "line": 17,
@@ -3645,7 +3645,7 @@
     "expandedKeys": []
   },
   "content/靶机记录/Deskfail.md": {
-    "scroll": 68.43481665144199,
+    "scroll": 68.88689751174526,
     "cursor": {
       "from": {
         "line": 75,
@@ -3775,7 +3775,7 @@
     "expandedKeys": []
   },
   "content/安全学习/Linux提权/Capabilities提权.md": {
-    "scroll": 24.279533105252565,
+    "scroll": 27.246812683883622,
     "cursor": {
       "from": {
         "line": 58,
@@ -3789,28 +3789,28 @@
     "expandedKeys": []
   },
   "content/靶机记录/Margin.md": {
-    "scroll": 0,
+    "scroll": 57.09511494252874,
     "cursor": {
       "from": {
-        "line": 407,
+        "line": 78,
         "ch": 0
       },
       "to": {
-        "line": 407,
+        "line": 78,
         "ch": 0
       }
     },
     "expandedKeys": []
   },
   "content/靶机记录/Clon3.md": {
-    "scroll": 75.49712643678161,
+    "scroll": 123.97011494252874,
     "cursor": {
       "from": {
-        "line": 0,
+        "line": 126,
         "ch": 0
       },
       "to": {
-        "line": 0,
+        "line": 126,
         "ch": 0
       }
     },
@@ -3831,21 +3831,21 @@
     "expandedKeys": []
   },
   "content/靶机记录/S3arch.md": {
-    "scroll": 36.87528735632184,
+    "scroll": 145.69655172413792,
     "cursor": {
       "from": {
-        "line": 38,
-        "ch": 102
+        "line": 155,
+        "ch": 34
       },
       "to": {
-        "line": 38,
-        "ch": 102
+        "line": 155,
+        "ch": 34
       }
     },
     "expandedKeys": []
   },
   "content/靶机记录/Onlin3.md": {
-    "scroll": 104.84865081973199,
+    "scroll": 52.74039965247611,
     "cursor": {
       "from": {
         "line": 110,
@@ -3868,6 +3868,48 @@
       "to": {
         "line": 6,
         "ch": 26
+      }
+    },
+    "expandedKeys": []
+  },
+  "content/安全学习/Linux提权/提权总览.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "content/安全学习/Linux提权/计划任务提权.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "content/安全学习/Linux提权/index.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
       }
     },
     "expandedKeys": []
