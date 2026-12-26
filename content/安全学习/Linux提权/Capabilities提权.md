@@ -24,7 +24,12 @@
 | `CAP_NET_BIND_SERVICE` | 绑定低于 1024 的端口        | 确认业务是否确实需要          |
 # 相关命令
 ```bash
-which getcap setcap capsh getpcaps
+┌──(kali㉿JYlover)-[~]
+└─$ which getcap setcap capsh getpcaps
+/usr/sbin/getcap
+/usr/sbin/setcap
+/usr/sbin/capsh
+/usr/sbin/getpcaps
 ```
 这是几个关于**Capabilities**的命令
 
