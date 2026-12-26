@@ -3775,15 +3775,15 @@
     "expandedKeys": []
   },
   "content/安全学习/Linux提权/Capabilities提权.md": {
-    "scroll": 38.003595946387705,
+    "scroll": 47.14540229885058,
     "cursor": {
       "from": {
-        "line": 41,
-        "ch": 9
+        "line": 63,
+        "ch": 15
       },
       "to": {
-        "line": 41,
-        "ch": 9
+        "line": 63,
+        "ch": 15
       }
     },
     "expandedKeys": []
@@ -3915,6 +3915,20 @@
     "expandedKeys": []
   },
   "content/安全学习/Linux提权/未命名.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "content/安全学习/Linux提权/systemd.md": {
     "scroll": 0,
     "cursor": {
       "from": {

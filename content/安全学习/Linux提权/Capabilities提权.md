@@ -53,7 +53,7 @@ cp "$(command -v python3)" /tmp/python3-cap-lab # 复制一份python解释器做
 sudo setcap cap_setuid+ep /tmp/python3-cap-lab # 给python解释器赋予cap_setuid这个Capabilities
 
 /tmp/python3-cap-lab -c 'import os; os.setuid(0); print("uid =", os.getuid()); os.system("id")'
-# 用python解释器直接给自己setuid为0，也就是root。并且执行id命令
+# 用复制出来的python解释器直接给自己setuid为0，也就是root。并且执行id命令
 
 python3 -c 'import os; os.setuid(0); print("uid =", os.getuid()); os.system("id")'
 # 用原来的python（也就是没有Capabilities的python）做对照
